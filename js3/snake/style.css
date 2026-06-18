@@ -1,0 +1,68 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Background */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Main container */
+.game-container {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.05);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(8px);
+  box-shadow: 0 0 25px rgba(0, 255, 0, 0.2);
+}
+
+/* Title */
+h1 {
+  color: #00ffcc;
+  margin-bottom: 15px;
+}
+
+/* Canvas */
+canvas {
+  background: #111;
+  border: 3px solid #00ffcc;
+  border-radius: 10px;
+  box-shadow: 0 0 20px rgba(0, 255, 200, 0.3);
+}
+
+/* Button container */
+.controls {
+  margin-top: 15px;
+}
+
+/* Button */
+button {
+  padding: 10px 20px;
+  border: none;
+  background: #00ffcc;
+  color: black;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+/* Hover */
+button:hover {
+  background: #00ccaa;
+  transform: scale(1.05);
+}
+
+/* Click */
+button:active {
+  transform: scale(0.95);
+}

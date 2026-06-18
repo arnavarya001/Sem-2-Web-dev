@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>
+        <input type="text " style="font-size: 50px;" required>
+        <button onclick="addtodo()" style="font-size: 50px;">hehe</button>
+    </div>
+    <ul>
+
+    </ul>
+    <script>
+        function addtodo() {
+            // console.log("hi");
+            let input = document.querySelectorAll("input");
+            let li = document.createElement("li")
+            if (input[0].value == "") {
+                alert("mat kar lala mat kar")
+                return;
+            }
+
+            //   li.innerHTML=input[0].value;
+            li.innerHTML = `${input[0].value } <button onclick="removetodo(this)">delete</button>`
+            console.log(li);
+            let ul = document.querySelectorAll("ul")
+            if (li.innerHTML != "")
+                ul[0].append(li);
+            input[0].value = "";
+        }
+
+
+        function removetodo(element) {
+            console.log("remove")
+            //   element.remove();
+            element.parentElement.remove();
+
+        }
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Students Data</title>
+</head>
+<body style="background:linear-gradient(135deg,#667eea,#764ba2);padding:30px;font-family:Arial,sans-serif;">
+
+    <h1 style="text-align:center;color:white;margin-bottom:30px;font-size:40px;">
+        Students Data Profile
+    </h1>
+
+    <a href="/" 
+       style="display:inline-block;padding:12px 20px;background:white;color:#333;text-decoration:none;border-radius:8px;font-weight:bold;margin-bottom:25px;">
+       🏠 Back to Home
+    </a>
+
+    <div style="max-width:1000px;margin:auto;">
+
+        <% allstudent.forEach((element)=>{ %>
+
+        <div style="background:white;border-radius:15px;padding:25px;margin-bottom:25px;
+                    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+                    border-left:6px solid #667eea;">
+
+            <p style="margin:10px 0;font-size:17px;">
+                <strong>ID:</strong> <%= element._id %>
+            </p>
+
+            <p style="margin:10px 0;font-size:17px;">
+                <strong>Name:</strong> <%= element.name %>
+            </p>
+
+            <p style="margin:10px 0;font-size:17px;">
+                <strong>Age:</strong> <%= element.age %>
+            </p>
+
+            <p style="margin:10px 0;font-size:17px;">
+                <strong>Course:</strong> <%= element.course %>
+            </p>
+
+            <p style="margin:10px 0;font-size:17px;">
+                <strong>Email:</strong> <%= element.email %>
+            </p>
+
+            <div style="margin-top:20px;">
+
+                <a href="/edit/<%= element._id %>"
+                   style="background:#0d6efd;color:white;padding:10px 18px;
+                          text-decoration:none;border-radius:6px;
+                          margin-right:10px;font-weight:bold;">
+                    ✏️ Edit
+                </a>
+
+                <a href="/delete/<%= element._id %>"
+                   style="background:#dc3545;color:white;padding:10px 18px;
+                          text-decoration:none;border-radius:6px;
+                          font-weight:bold;">
+                    🗑️ Delete
+                </a>
+
+            </div>
+
+        </div>
+
+        <% }) %>
+
+    </div>
+
+</body>
+</html>
